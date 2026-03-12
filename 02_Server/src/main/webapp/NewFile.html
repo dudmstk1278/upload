@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+	실행을 한 번 (서버 실행)하고 나면,
+	바디에서 코드 수정을 했다 > 그러면 저장 잘 해줘야 함.
+	소스 수정 > 저장 > 새로고침(브라우저) 해야 함.
+	ctrl + shift + r = 캐시 비우고 새로고침 단축키 (js, css 적용 잘되게)
+	캐시 = 크레파스 비유 ...!
+	
+	톰캣이 버그가 있을때 (잘 안될때)
+	1. 캐시 비우고 새로고침 (ctrl + shift + r)
+	2. 서버 실행 다시하기 (콘솔쪽 서버탭에 우클릭, restart)
+	3. tom 우클릭 clean 클릭
+	4. tom에 실려있는거 지우고 다시 실행
+	5. tomcat 다시 잡기 (삭제 - 다시 잡기)
+	------------------------------------------------------ 95% 해결
+	
+	1. encountered 에러 = 어노테이션 에러.
+	2. java.lang.classnotfoundexception : 
+		startup.bootstrap 
+		= 1. java compiler version (윈도우 - 프리퍼런스스 - 자바 - 컴파일러 - 버전 수정)
+		= 2. 이클립스 재부팅하기 
+
+	3. already in user .. port (이미 쓰고 있다는 의미)
+		3-1. cmd를 타자치고 netstat -oan 옵션 입력, 엔터
+			taskkill -f /pid 입력하고, 그 프로세스 아이디를 옆에 치고 엔터
+			아래 servers에 톰캣이 stopped되어 있으면 된 것
+			
+		3-2. 컴터 재부팅
+		
+	
+	********[기억할 것!!!]********
+	1. 캐시 비우고 새로고침 (ctrl + shift + r)
+	2. 서버 실행 다시하기 (콘솔쪽 서버탭에 우클릭, restart)
+	3. tom 우클릭 clean 클릭
+	1. encountered 에러 = 어노테이션 에러.
+
+
+</body>
+</html>

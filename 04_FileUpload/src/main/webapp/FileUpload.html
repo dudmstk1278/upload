@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+
+<!-- 
+
+	프로젝트 > 빌드패스 > 라이브러리(탭)
+	
+	web(플젝-프로젝트) -> web-inf -> lib (자르를 여기에 집어넣음)
+	cos.jar를 넣을 것임
+	
+	1. 파일 업로드를 하는 경우 html에서 신경쓸게 단 2개
+		1) post로 해야 한다.
+		2) enctype(포장방식)을 바꿔야 한다. multipart/form-data
+
+ -->
+
+
+	<form action="FileUpload" method="post" enctype="multipart/form-data">
+		이름 : <input name = "name">
+		사진 : <input name = "pic" type="file">
+		기타 : <input name = "etc" type="file">
+		<button>upload!</button>
+	</form>
+
+
+
+
+</body>
+</html>

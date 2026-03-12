@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+
+</head>
+<body>
+<!-- 
+	id, pw 입력받아서 로그인 시도
+		- es, 1004의 데이터가 맞다고 가정
+		
+	결과창(아웃풋)
+	ID: xx
+	PW: xx
+	로그인 성공!
+	
+		id, pw -> 로그인 성공!
+		id -> 존재하지 않는 회원입니다.
+		pw -> 비밀번호 오류
+		
+		결과 메세지는 빨간색으로.
+ -->
+ 
+  <!-- 1. form 만들기(*인풋 만들기) -->
+  <!-- 목적지 액션 -->
+ 	<form action="Login" method = "post"> 
+ 		 <!-- 파라미터 = id, pw -->
+ 		ID <input name = "id"> <br>
+ 		PW <input name = "pw"> <br>
+ 		<button>login</button>
+ 	</form>
+ 	
+ 	  <!-- 8. method = "post" 붙여주면 url에 아이디, 패스워드 정보(파라미터) 안뜸. -->
+
+</body>
+</html>
